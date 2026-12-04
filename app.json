@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "Mochi Companion",
+    "slug": "mochi-companion",
+    "scheme": "mochi",
+    "version": "1.0.0",
+    "icon": "./assets/mochi-hero.png",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.mochi.companion",
+      "infoPlist": {
+        "NSLocalNetworkUsageDescription": "Mochi uses your local Wi-Fi to communicate directly with your robot.",
+        "NSAppTransportSecurity": { "NSAllowsLocalNetworking": true }
+      }
+    },
+    "android": {
+      "package": "com.mochi.companion",
+      "permissions": ["INTERNET", "ACCESS_NETWORK_STATE"]
+    },
+    "web": { "bundler": "metro", "output": "static", "name": "Mochi Companion" },
+    "plugins": [
+      "expo-router",
+      ["expo-build-properties", { "android": { "usesCleartextTraffic": true } }]
+    ]
+  }
+}

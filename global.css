@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+body {
+  margin: 0;
+  background: #ebe8f5;
+}
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+input,
+button {
+  font: inherit;
+}
+*:focus-visible {
+  outline: 2px solid #8c73d8;
+  outline-offset: 4px;
+}
