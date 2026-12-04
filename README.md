@@ -1,4 +1,4 @@
-# Mochi Companion
+# Eira App
 
 Aplikasi Expo / React Native untuk robot desktop ESP8266 dengan tampilan lavender, karakter 3D, light/dark mode, dan kontrol Wi-Fi lokal. Nama aplikasi adalah **Mochi Companion**; nama folder repository dapat tetap `eira-app`.
 
